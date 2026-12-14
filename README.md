@@ -2,7 +2,7 @@
 
 **Senior Software Engineer · Full-Stack Engineering · Backend Systems · Applied AI**
 
-I build dependable software across the full stack, from backend services and APIs to responsive product interfaces and AI-enabled enterprise workflows.
+With 8+ years of software engineering experience, I build dependable software across the full stack, from backend services and APIs to responsive product interfaces and AI-enabled enterprise workflows.
 
 My experience spans fintech, telecommunications, e-commerce and enterprise platforms. I work primarily with **Java, Spring Boot, React, TypeScript, Angular and Next.js**, with a strong focus on API design, microservices, distributed workflows, maintainable architecture and practical engineering outcomes.
 
