@@ -24,7 +24,7 @@ I enjoy taking complex business and operational requirements and turning them in
 ## Professional experience
 
 ### Senior Software Engineer · Mphasis
-*April 2025 – Present*
+*April 2025 – December 2026*
 
 Working across enterprise engineering initiatives, including fintech transaction processing and AI-assisted IT service management.
 
