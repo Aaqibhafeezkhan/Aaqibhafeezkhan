@@ -1,3 +1,6 @@
+<details>
+<summary><strong>Show full profile</strong></summary>
+
 # Aaqibhafeez Khan
 
 **Senior Software Engineer · Full-Stack Engineering · Backend Systems · Applied AI**
@@ -14,9 +17,6 @@ I enjoy taking complex business and operational requirements and turning them in
 
 ## What I bring
 
-<details>
-<summary><strong>What I bring</strong></summary>
-
 - **Full-stack product engineering:** Building user-facing applications alongside the APIs and services that power them.
 - **Backend and distributed systems:** Designing Spring Boot services, REST and GraphQL APIs, transaction-processing workflows and service integrations.
 - **Enterprise problem-solving:** Working across complex domains where reliability, traceability, security and maintainability matter.
@@ -24,12 +24,8 @@ I enjoy taking complex business and operational requirements and turning them in
 - **End-to-end ownership:** Moving between requirements, technical design, implementation, integration, debugging and ongoing improvement.
 - **Collaborative engineering:** Working with cross-functional teams, contributing to code reviews and building software that can be maintained by others.
 
-</details>
 
 ## Professional experience
-
-<details>
-<summary><strong>Professional experience</strong></summary>
 
 ### Senior Software Engineer · Mphasis
 *April 2025 – December 2026*
@@ -62,12 +58,8 @@ Working across enterprise engineering initiatives, including fintech transaction
 - Worked with JavaScript-based application development, API integrations and database-backed functionality.
 - Developed a foundation in practical software delivery, debugging and collaborative development.
 
-</details>
 
 ## Technical strengths
-
-<details>
-<summary><strong>Technical strengths</strong></summary>
 
 | Area | Technologies and concepts |
 |---|---|
@@ -80,12 +72,8 @@ Working across enterprise engineering initiatives, including fintech transaction
 | Architecture and integration | Distributed systems, API design, WebSockets, caching, authentication and authorization, real-time applications |
 | Engineering tools | Git, GitHub, Bitbucket, Maven, Gradle, Postman, Swagger/OpenAPI, Jira, Confluence |
 
-</details>
 
 ## Engineering interests
-
-<details>
-<summary><strong>Engineering interests</strong></summary>
 
 I am particularly interested in the intersection of reliable software engineering and applied AI:
 
@@ -95,12 +83,8 @@ I am particularly interested in the intersection of reliable software engineerin
 - Designing useful developer tools and automation.
 - Exploring cloud-native architecture, MLOps and production AI systems.
 
-</details>
 
 ## Selected work
-
-<details>
-<summary><strong>Selected work</strong></summary>
 
 I maintain a curated collection of projects that demonstrates my work across application engineering, backend development, AI experimentation and developer tooling.
 
@@ -110,12 +94,8 @@ I maintain a curated collection of projects that demonstrates my work across app
   </a>
 </p>
 
-</details>
 
 ## Open-source contributions
-
-<details>
-<summary><strong>Open-source contributions</strong></summary>
 
 I contribute to projects across different repositories and ecosystems, with a focus on practical improvements, bug fixes, tests and developer experience. I value clear, focused changes that are easy for maintainers to understand and review.
 
@@ -125,7 +105,6 @@ I contribute to projects across different repositories and ecosystems, with a fo
   </a>
 </p>
 
-</details>
 
 ## Let's connect
 
@@ -141,3 +120,5 @@ I am interested in senior software engineering opportunities focused on **full-s
 <p align="center">
   <i>Building reliable systems across frontend, backend, cloud and AI.</i>
 </p>
+
+</details>
